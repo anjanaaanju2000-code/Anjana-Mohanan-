@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+:root {
+  --bg-salon: #fdfaf7;
+  --accent-gold: #c5a059;
+}
+
+body {
+  background-color: var(--bg-salon);
+  color: #1a1a1a;
+  @apply antialiased selection:bg-rose-100;
+}
+
+.glass-panel {
+  @apply bg-white/40 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.tool-btn {
+  @apply p-4 rounded-full transition-all duration-300 flex items-center justify-center hover:scale-110 active:scale-95;
+}
+
+.tool-btn-active {
+  @apply bg-white shadow-lg scale-110 border border-rose-200;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 rounded-full hover:bg-slate-300;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
